@@ -1,0 +1,16 @@
+blogSchema -
+
+title - req
+body - req
+coverImageUrl - req -false
+created by - type : Schema.Types.ObjectID,
+req - "user"
+timestamps - true
+
+model -  name - blog
+
+Views -false
+
+addfile.ejs - add a form
+
+add a route - blog.js

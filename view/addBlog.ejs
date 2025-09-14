@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("./partials/head") %>
+    <title>Blogify | Add New Blog</title>
+</head>
+<body>
+    <%- include("./partials/navbar") %>
+    <div class="container mt-4">
+        <form action="/add-new-blog/add-blog" method="post" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="BlogCover" class="form-label">Choose Cover</label>
+            <input type="file" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" name="coverImage">
+            </div>
+
+            <div class="mb-3">
+                <label for="BlogTitle" class="form-label">Title</label>
+            <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" name="title">
+            </div>
+
+            <div class="mb-3">
+                <label for="BlogBody" class="form-label">Body</label>
+            <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" style="height: 200px" name="body">
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+    <%- include("./partials/script") %>
+</body>
+</html>
